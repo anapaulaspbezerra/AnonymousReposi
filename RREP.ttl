@@ -1,0 +1,480 @@
+@prefix : <https://w3id.org/rrep/modelo/#>.
+@prefix gufo: <http://purl.org/nemo/gufo#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+<https://w3id.org/rrep/modelo/> rdf:type owl:Ontology;
+    owl:imports gufo:.
+:RecursoEducacionalDigital rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "RecursoEducacionalDigital"@en.
+:VersaoDoRecurso rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "VersaoDoRecurso"@en.
+:Distribuicao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "Distribuicao"@en.
+:RegistroDeMetadados rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "RegistroDeMetadados"@en.
+:CatalogoDoRepositorio rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:VariableCollection;
+    rdfs:label "CatalogoDoRepositorio"@en.
+:VersaoDoVocabulario rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "VersaoDoVocabulario"@en.
+:DataDeModificacao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "DataDeModificacao"@en.
+:RotuloDaVersaoDoRecurso rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "RotuloDaVersaoDoRecurso"@en.
+:DataDeLancamento rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "DataDeLancamento"@en.
+:TipoDeMidia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "TipoDeMidia"@en.
+:MidiaDocumentoPortatil rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaDocumentoPortatil"@en.
+:MidiaPaginaWeb rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaPaginaWeb"@en.
+:MidiaVideo rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaVideo"@en.
+:MidiaCodigoFonte rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaCodigoFonte"@en.
+:MidiaArquivoCompactado rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaArquivoCompactado"@en.
+:MidiaApresentacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MidiaApresentacao"@en.
+:SomaDeVerificacao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "SomaDeVerificacao"@en.
+:SomaSha256 rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "SomaSha256"@en.
+:SomaSha512 rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "SomaSha512"@en.
+:LinguagemDeProgramacao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "LinguagemDeProgramacao"@en.
+:VersaoDeLinguagem rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "VersaoDeLinguagem"@en.
+:RotuloDaVersaoDeLinguagem rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "RotuloDaVersaoDeLinguagem"@en.
+:Idioma rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "Idioma"@en.
+:Licenca rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "Licenca"@en.
+:LicencaCreativeCommons rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "LicencaCreativeCommons"@en.
+:LicencaDeSoftware rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "LicencaDeSoftware"@en.
+:LicencaProprietaria rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "LicencaProprietaria"@en.
+:NivelDeEnsinoPretendido rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "NivelDeEnsinoPretendido"@en.
+:NivelDeEducacaoBasica rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelDeEducacaoBasica"@en.
+:NivelDeEducacaoSuperior rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelDeEducacaoSuperior"@en.
+:NivelProfissionalEContinuado rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelProfissionalEContinuado"@en.
+:NivelFundamental rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelFundamental"@en.
+:NivelMedio rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelMedio"@en.
+:NivelTecnico rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelTecnico"@en.
+:NivelGraduacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelGraduacao"@en.
+:NivelPosGraduacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelPosGraduacao"@en.
+:NivelFormacaoContinuada rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelFormacaoContinuada"@en.
+:PublicoPretendido rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "PublicoPretendido"@en.
+:PublicoEstudante rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "PublicoEstudante"@en.
+:PublicoDocente rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "PublicoDocente"@en.
+:PublicoMonitor rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "PublicoMonitor"@en.
+:PublicoProfissional rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "PublicoProfissional"@en.
+:MaterialDeEstudo rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MaterialDeEstudo"@en.
+:AtividadePratica rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AtividadePratica"@en.
+:RecursoDeSoftware rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "RecursoDeSoftware"@en.
+:MaterialEscrito rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MaterialEscrito"@en.
+:MaterialDeApresentacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "MaterialDeApresentacao"@en.
+:Apostila rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Apostila"@en.
+:LivroTexto rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "LivroTexto"@en.
+:Artigo rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Artigo"@en.
+:Slide rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Slide"@en.
+:Videoaula rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Videoaula"@en.
+:Exercicio rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Exercicio"@en.
+:ListaDeExercicio rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ListaDeExercicio"@en.
+:ProjetoPratico rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ProjetoPratico"@en.
+:Tutorial rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Tutorial"@en.
+:Ferramenta rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "Ferramenta"@en.
+:JogoEducacional rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "JogoEducacional"@en.
+:CodigoFonte rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CodigoFonte"@en.
+:EdicaoDoFramework rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "EdicaoDoFramework"@en.
+:RotuloDaEdicao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "RotuloDaEdicao"@en.
+:AreaDeConhecimento rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "AreaDeConhecimento"@en.
+:UnidadeDeConhecimento rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "UnidadeDeConhecimento"@en.
+:EspecificacaoDeCompetencia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "EspecificacaoDeCompetencia"@en.
+:TarefaDaCompetencia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "TarefaDaCompetencia"@en.
+:ConhecimentoDaCompetencia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "ConhecimentoDaCompetencia"@en.
+:DisposicaoProfissional rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "DisposicaoProfissional"@en.
+:CompetenciaDaAreaSoftware rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDaAreaSoftware"@en.
+:CompetenciaDaAreaSistemas rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDaAreaSistemas"@en.
+:CompetenciaDaAreaAplicacoes rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDaAreaAplicacoes"@en.
+:CompetenciaDaAreaTeoria rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDaAreaTeoria"@en.
+:CompetenciaDeProjeto rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeProjeto"@en.
+:CompetenciaDeDesenvolvimento rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeDesenvolvimento"@en.
+:CompetenciaDeAvaliacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeAvaliacao"@en.
+:CompetenciaDeManutencao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeManutencao"@en.
+:CompetenciaDeAceitacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeAceitacao"@en.
+:CompetenciaDeMelhoria rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeMelhoria"@en.
+:CompetenciaDeTeoria rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "CompetenciaDeTeoria"@en.
+:NivelDeNucleo rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "NivelDeNucleo"@en.
+:NucleoCS rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NucleoCS"@en.
+:NucleoDeArea rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NucleoDeArea"@en.
+:NivelExigido rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "NivelExigido"@en.
+:ExigeExplicar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ExigeExplicar"@en.
+:ExigeAplicar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ExigeAplicar"@en.
+:ExigeAvaliar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ExigeAvaliar"@en.
+:ExigeDesenvolver rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ExigeDesenvolver"@en.
+:AlvoDoAlinhamento rdf:type owl:Class, gufo:RoleMixin, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "AlvoDoAlinhamento"@en.
+:UnidadeAlvo rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "UnidadeAlvo"@en.
+:EspecificacaoAlvo rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "EspecificacaoAlvo"@en.
+:AlinhamentoDeCompetencia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Relator;
+    rdfs:label "AlinhamentoDeCompetencia"@en.
+:RecursoAlinhado rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoAlinhado"@en.
+:AlinhamentoDeEnsino rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AlinhamentoDeEnsino"@en.
+:AlinhamentoDeAvaliacao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AlinhamentoDeAvaliacao"@en.
+:AlinhamentoDeDemonstracao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AlinhamentoDeDemonstracao"@en.
+:AlinhamentoDeRequisito rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AlinhamentoDeRequisito"@en.
+:AlinhamentoDePreRequisito rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "AlinhamentoDePreRequisito"@en.
+:RecursoQueEnsina rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoQueEnsina"@en.
+:RecursoQueAvalia rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoQueAvalia"@en.
+:RecursoQueDemonstra rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoQueDemonstra"@en.
+:RecursoQueExige rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoQueExige"@en.
+:RecursoComPreRequisito rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "RecursoComPreRequisito"@en.
+:NivelDeHabilidade rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "NivelDeHabilidade"@en.
+:NivelExplicar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelExplicar"@en.
+:NivelAplicar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelAplicar"@en.
+:NivelAvaliar rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelAvaliar"@en.
+:NivelDesenvolver rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "NivelDesenvolver"@en.
+:Evidencia rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:IntrinsicMode;
+    rdfs:label "Evidencia"@en.
+:ConfiancaDoAlinhamento rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Quality;
+    rdfs:label "ConfiancaDoAlinhamento"@en.
+:AlinhamentoPendenteDeValidacao rdf:type owl:Class, gufo:Phase, owl:NamedIndividual;
+    rdfs:label "AlinhamentoPendenteDeValidacao"@en.
+:AlinhamentoValidado rdf:type owl:Class, gufo:Phase, owl:NamedIndividual;
+    rdfs:label "AlinhamentoValidado"@en.
+:ConceitoDeProgramacao rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:FunctionalComplex;
+    rdfs:label "ConceitoDeProgramacao"@en.
+:ConceitoDeFundamentos rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeFundamentos"@en.
+:ConceitoDeArmazenamento rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeArmazenamento"@en.
+:ConceitoDeExpressao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeExpressao"@en.
+:ConceitoDeControleDeFluxo rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeControleDeFluxo"@en.
+:ConceitoDeSelecao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeSelecao"@en.
+:ConceitoDeRepeticao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeRepeticao"@en.
+:ConceitoDeEstruturaDeDados rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeEstruturaDeDados"@en.
+:ConceitoDeEstruturaLinear rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeEstruturaLinear"@en.
+:ConceitoDeEstruturaNaoLinear rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeEstruturaNaoLinear"@en.
+:ConceitoDeAbstracao rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeAbstracao"@en.
+:ConceitoDeAbstracaoProcedimental rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeAbstracaoProcedimental"@en.
+:ConceitoDeAbstracaoDeDados rdf:type owl:Class, gufo:SubKind, owl:NamedIndividual;
+    rdfs:label "ConceitoDeAbstracaoDeDados"@en.
+:DependenciaConceitual rdf:type owl:Class, gufo:Kind, owl:NamedIndividual;
+    rdfs:subClassOf gufo:Relator;
+    rdfs:label "DependenciaConceitual"@en.
+:ConceitoPreRequisito rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "ConceitoPreRequisito"@en.
+:ConceitoDependente rdf:type owl:Class, gufo:Role, owl:NamedIndividual;
+    rdfs:label "ConceitoDependente"@en.
+:NivelDeEducacaoBasica rdfs:subClassOf :NivelDeEnsinoPretendido.
+:NivelDeEducacaoSuperior rdfs:subClassOf :NivelDeEnsinoPretendido.
+:NivelProfissionalEContinuado rdfs:subClassOf :NivelDeEnsinoPretendido.
+:NivelFundamental rdfs:subClassOf :NivelDeEducacaoBasica.
+:NivelMedio rdfs:subClassOf :NivelDeEducacaoBasica.
+:NivelGraduacao rdfs:subClassOf :NivelDeEducacaoSuperior.
+:NivelPosGraduacao rdfs:subClassOf :NivelDeEducacaoSuperior.
+:NivelTecnico rdfs:subClassOf :NivelProfissionalEContinuado.
+:NivelFormacaoContinuada rdfs:subClassOf :NivelProfissionalEContinuado.
+:PublicoEstudante rdfs:subClassOf :PublicoPretendido.
+:PublicoDocente rdfs:subClassOf :PublicoPretendido.
+:PublicoMonitor rdfs:subClassOf :PublicoPretendido.
+:PublicoProfissional rdfs:subClassOf :PublicoPretendido.
+:MidiaDocumentoPortatil rdfs:subClassOf :TipoDeMidia.
+:MidiaPaginaWeb rdfs:subClassOf :TipoDeMidia.
+:MidiaVideo rdfs:subClassOf :TipoDeMidia.
+:MidiaCodigoFonte rdfs:subClassOf :TipoDeMidia.
+:MidiaArquivoCompactado rdfs:subClassOf :TipoDeMidia.
+:MidiaApresentacao rdfs:subClassOf :TipoDeMidia.
+:SomaSha256 rdfs:subClassOf :SomaDeVerificacao.
+:SomaSha512 rdfs:subClassOf :SomaDeVerificacao.
+:LicencaCreativeCommons rdfs:subClassOf :Licenca.
+:LicencaDeSoftware rdfs:subClassOf :Licenca.
+:LicencaProprietaria rdfs:subClassOf :Licenca.
+:CompetenciaDaAreaSoftware rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDaAreaSistemas rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDaAreaAplicacoes rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDaAreaTeoria rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeProjeto rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeDesenvolvimento rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeAvaliacao rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeManutencao rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeAceitacao rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeMelhoria rdfs:subClassOf :EspecificacaoDeCompetencia.
+:CompetenciaDeTeoria rdfs:subClassOf :EspecificacaoDeCompetencia.
+:NucleoCS rdfs:subClassOf :NivelDeNucleo.
+:NucleoDeArea rdfs:subClassOf :NivelDeNucleo.
+:ExigeExplicar rdfs:subClassOf :NivelExigido.
+:ExigeAplicar rdfs:subClassOf :NivelExigido.
+:ExigeAvaliar rdfs:subClassOf :NivelExigido.
+:ExigeDesenvolver rdfs:subClassOf :NivelExigido.
+:MaterialDeEstudo rdfs:subClassOf :RecursoEducacionalDigital.
+:AtividadePratica rdfs:subClassOf :RecursoEducacionalDigital.
+:RecursoDeSoftware rdfs:subClassOf :RecursoEducacionalDigital.
+:MaterialEscrito rdfs:subClassOf :MaterialDeEstudo.
+:MaterialDeApresentacao rdfs:subClassOf :MaterialDeEstudo.
+:Apostila rdfs:subClassOf :MaterialEscrito.
+:LivroTexto rdfs:subClassOf :MaterialEscrito.
+:Artigo rdfs:subClassOf :MaterialEscrito.
+:Slide rdfs:subClassOf :MaterialDeApresentacao.
+:Videoaula rdfs:subClassOf :MaterialDeApresentacao.
+:Exercicio rdfs:subClassOf :AtividadePratica.
+:ListaDeExercicio rdfs:subClassOf :AtividadePratica.
+:ProjetoPratico rdfs:subClassOf :AtividadePratica.
+:Tutorial rdfs:subClassOf :AtividadePratica, :MaterialDeEstudo.
+:Ferramenta rdfs:subClassOf :RecursoDeSoftware.
+:JogoEducacional rdfs:subClassOf :RecursoDeSoftware.
+:CodigoFonte rdfs:subClassOf :RecursoDeSoftware.
+:UnidadeAlvo rdfs:subClassOf :UnidadeDeConhecimento.
+:EspecificacaoAlvo rdfs:subClassOf :EspecificacaoDeCompetencia.
+:UnidadeAlvo rdfs:subClassOf :AlvoDoAlinhamento.
+:EspecificacaoAlvo rdfs:subClassOf :AlvoDoAlinhamento.
+:RecursoAlinhado rdfs:subClassOf :RecursoEducacionalDigital.
+:AlinhamentoDeEnsino rdfs:subClassOf :AlinhamentoDeCompetencia.
+:AlinhamentoDeAvaliacao rdfs:subClassOf :AlinhamentoDeCompetencia.
+:AlinhamentoDeDemonstracao rdfs:subClassOf :AlinhamentoDeCompetencia.
+:AlinhamentoDeRequisito rdfs:subClassOf :AlinhamentoDeCompetencia.
+:AlinhamentoDePreRequisito rdfs:subClassOf :AlinhamentoDeRequisito.
+:RecursoQueEnsina rdfs:subClassOf :RecursoAlinhado.
+:RecursoQueAvalia rdfs:subClassOf :RecursoAlinhado.
+:RecursoQueDemonstra rdfs:subClassOf :RecursoAlinhado.
+:RecursoQueExige rdfs:subClassOf :RecursoAlinhado.
+:RecursoComPreRequisito rdfs:subClassOf :RecursoQueExige.
+:NivelExplicar rdfs:subClassOf :NivelDeHabilidade.
+:NivelAplicar rdfs:subClassOf :NivelDeHabilidade.
+:NivelAvaliar rdfs:subClassOf :NivelDeHabilidade.
+:NivelDesenvolver rdfs:subClassOf :NivelDeHabilidade.
+:AlinhamentoPendenteDeValidacao rdfs:subClassOf :AlinhamentoDeCompetencia.
+:AlinhamentoValidado rdfs:subClassOf :AlinhamentoDeCompetencia.
+:ConceitoPreRequisito rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDependente rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDeFundamentos rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDeArmazenamento rdfs:subClassOf :ConceitoDeFundamentos.
+:ConceitoDeExpressao rdfs:subClassOf :ConceitoDeFundamentos.
+:ConceitoDeControleDeFluxo rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDeSelecao rdfs:subClassOf :ConceitoDeControleDeFluxo.
+:ConceitoDeRepeticao rdfs:subClassOf :ConceitoDeControleDeFluxo.
+:ConceitoDeEstruturaDeDados rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDeEstruturaLinear rdfs:subClassOf :ConceitoDeEstruturaDeDados.
+:ConceitoDeEstruturaNaoLinear rdfs:subClassOf :ConceitoDeEstruturaDeDados.
+:ConceitoDeAbstracao rdfs:subClassOf :ConceitoDeProgramacao.
+:ConceitoDeAbstracaoProcedimental rdfs:subClassOf :ConceitoDeAbstracao.
+:ConceitoDeAbstracaoDeDados rdfs:subClassOf :ConceitoDeAbstracao.
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NivelDeEducacaoBasica :NivelProfissionalEContinuado :NivelDeEducacaoSuperior).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NivelFundamental :NivelMedio).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NivelGraduacao :NivelPosGraduacao).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NivelTecnico :NivelFormacaoContinuada).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:PublicoMonitor :PublicoEstudante :PublicoProfissional :PublicoDocente).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:MidiaPaginaWeb :MidiaApresentacao :MidiaCodigoFonte :MidiaDocumentoPortatil :MidiaArquivoCompactado :MidiaVideo).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:SomaSha512 :SomaSha256).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:LicencaDeSoftware :LicencaProprietaria :LicencaCreativeCommons).
+:RecursoEducacionalDigital owl:equivalentClass [
+  rdf:type owl:Class;
+  owl:unionOf (:MaterialDeEstudo :AtividadePratica :RecursoDeSoftware)
+].
+[ rdf:type owl:AllDisjointClasses ] owl:members (:MaterialEscrito :MaterialDeApresentacao).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:Artigo :Apostila :LivroTexto).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:Slide :Videoaula).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:Exercicio :Tutorial :ProjetoPratico :ListaDeExercicio).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:CodigoFonte :Ferramenta :JogoEducacional).
+:AlvoDoAlinhamento owl:equivalentClass [
+  rdf:type owl:Class;
+  owl:unionOf (:UnidadeAlvo :EspecificacaoAlvo)
+].
+[ rdf:type owl:AllDisjointClasses ] owl:members (:AlinhamentoDeEnsino :AlinhamentoDeDemonstracao :AlinhamentoDeAvaliacao :AlinhamentoDeRequisito).
+:AlinhamentoDeCompetencia owl:equivalentClass [
+  rdf:type owl:Class;
+  owl:unionOf (:AlinhamentoDeEnsino :AlinhamentoDeDemonstracao :AlinhamentoDeAvaliacao :AlinhamentoDeRequisito)
+].
+:RecursoAlinhado owl:equivalentClass [
+  rdf:type owl:Class;
+  owl:unionOf (:RecursoQueDemonstra :RecursoQueExige :RecursoQueEnsina :RecursoQueAvalia)
+].
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NivelExplicar :NivelAplicar :NivelAvaliar :NivelDesenvolver).
+:AlinhamentoDeCompetencia owl:equivalentClass [
+  rdf:type owl:Class;
+  owl:unionOf (:AlinhamentoValidado :AlinhamentoPendenteDeValidacao)
+].
+[ rdf:type owl:AllDisjointClasses ] owl:members (:ConceitoDeArmazenamento :ConceitoDeExpressao).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:ConceitoDeRepeticao :ConceitoDeSelecao).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:ConceitoDeEstruturaNaoLinear :ConceitoDeEstruturaLinear).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:ConceitoDeAbstracaoProcedimental :ConceitoDeAbstracaoDeDados).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:NucleoCS :NucleoDeArea).
+[ rdf:type owl:AllDisjointClasses ] owl:members (:ExigeAvaliar :ExigeDesenvolver :ExigeAplicar :ExigeExplicar).
+:temVersao rdf:type owl:ObjectProperty;
+    rdfs:label "temVersao"@en.
+:recursoEducacionalDigital rdf:type owl:ObjectProperty.
+:recursoEducacionalDigital_7 rdfs:label "recursoEducacionalDigital"@en.
+:temDistribuicao rdf:type owl:ObjectProperty;
+    rdfs:label "temDistribuicao"@en.
+:versaoDoRecurso rdf:type owl:ObjectProperty.
+:versaoDoRecurso_6 rdfs:label "versaoDoRecurso"@en.
+:descreve rdf:type owl:ObjectProperty;
+    rdfs:label "descreve"@en.
+:registroDeMetadados rdf:type owl:ObjectProperty.
+:registroDeMetadados_2 rdfs:label "registroDeMetadados"@en.
+:usaVersaoDoVocabulario rdf:type owl:ObjectProperty;
+    rdfs:label "usaVersaoDoVocabulario"@en.
+:registroDeMetadados rdf:type owl:ObjectProperty.
+:registroDeMetadados_1 rdfs:label "registroDeMetadados"@en.
+:escritaEm rdf:type owl:ObjectProperty;
+    rdfs:label "escritaEm"@en.
+:versaoDoRecurso rdf:type owl:ObjectProperty.
+:versaoDoRecurso_4 rdfs:label "versaoDoRecurso"@en.
+:eVersaoDe rdf:type owl:ObjectProperty;
+    rdfs:label "eVersaoDe"@en.
+:versaoDeLinguagem rdf:type owl:ObjectProperty.
+:versaoDeLinguagem_2 rdfs:label "versaoDeLinguagem"@en.
+:disponivelEm rdf:type owl:ObjectProperty;
+    rdfs:label "disponivelEm"@en.
+:recursoEducacionalDigital rdf:type owl:ObjectProperty.
+:recursoEducacionalDigital_3 rdfs:label "recursoEducacionalDigital"@en.
+:licenciadoSob rdf:type owl:ObjectProperty;
+    rdfs:label "licenciadoSob"@en.
+:recursoEducacionalDigital rdf:type owl:ObjectProperty.
+:recursoEducacionalDigital_8 rdfs:label "recursoEducacionalDigital"@en.
+:baseadoEm rdf:type owl:ObjectProperty;
+    rdfs:label "baseadoEm"@en.
+:conhecimentoDaCompetencia rdf:type owl:ObjectProperty.
+:conhecimentoDaCompetencia_1 rdfs:label "conhecimentoDaCompetencia"@en.
+:refereAEdicao rdf:type owl:ObjectProperty;
+    rdfs:label "refereAEdicao"@en.
+:alinhamentoDeCompetencia rdf:type owl:ObjectProperty.
+:alinhamentoDeCompetencia_8 rdfs:label "alinhamentoDeCompetencia"@en.
+:aborda rdf:type owl:ObjectProperty;
+    rdfs:label "aborda"@en.
+:recursoEducacionalDigital rdf:type owl:ObjectProperty.
+:recursoEducacionalDigital_9 rdfs:label "recursoEducacionalDigital"@en.
+:requer rdf:type owl:ObjectProperty;
+    rdfs:label "requer"@en;
+    rdf:type gufo:MaterialRelationshipType.
+:conceitoDependente rdf:type owl:ObjectProperty.
+:conceitoDependente_2 rdfs:label "conceitoDependente"@en.
+:conceitoDependente rdf:type gufo:MaterialRelationshipType.
